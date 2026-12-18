@@ -1,0 +1,19 @@
+[
+  {
+    "id": "synthetic-1",
+    "forecast": {
+      "evidence": "forecast fixture",
+      "sha256": "24c204254a6af672b946de72a04de34bea01babb99379cb80554d15c8442e792",
+      "probability": 0.8,
+      "recorded_at": 100,
+      "deadline": 200
+    },
+    "result": {
+      "evidence": "outcome fixture",
+      "sha256": "c744b0e4f110c9dad156369a382ccd92e7cc84ea10b105343b2665a864efd7cd",
+      "outcome": true,
+      "observed_at": 150,
+      "recorded_at": 160
+    }
+  }
+]
